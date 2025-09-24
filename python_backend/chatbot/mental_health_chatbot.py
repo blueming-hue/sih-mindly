@@ -5,7 +5,7 @@ from textblob import TextBlob
 from sentiment.sentiment_analyzer import SentimentAnalyzer  # import your analyzer
 
 # # OpenRouter API info
-OPENROUTER_API_KEY = os.getenv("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")  # replace with your key
+OPENROUTER_API_KEY = os.getenv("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")  # replace with your key
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 class MentalHealthChatbot:
@@ -33,7 +33,7 @@ class MentalHealthChatbot:
 
             # Step 3: Prepare request for OpenRouter
             headers = {
-            "Authorization": f"Bearer {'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'}",
+            "Authorization": f"Bearer {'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'}",
             "Content-Type": "application/json"
             }
 
